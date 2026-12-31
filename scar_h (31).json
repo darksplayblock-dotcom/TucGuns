@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "III",
+  "SIS",
+  "DI "
+ ],
+ "key": {
+  "D": {
+   "item": "minecraft:black_dye"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "S": {
+   "item": "minecraft:sand"
+  }
+ },
+ "result": {
+  "item": "tacguns:scar_h"
+ }
+}

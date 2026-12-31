@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "  I",
+  "PIP",
+  "PD "
+ ],
+ "key": {
+  "D": {
+   "item": "minecraft:black_dye"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "P": {
+   "tag": "minecraft:planks"
+  }
+ },
+ "result": {
+  "item": "tacguns:kar98k"
+ }
+}

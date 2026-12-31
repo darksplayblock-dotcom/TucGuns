@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "BII",
+  "DID",
+  " I "
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:iron_block"
+  },
+  "D": {
+   "item": "minecraft:black_dye"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  }
+ },
+ "result": {
+  "item": "tacguns:saiga12"
+ }
+}

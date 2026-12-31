@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "III",
+  "DIL",
+  " I "
+ ],
+ "key": {
+  "D": {
+   "item": "minecraft:black_dye"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "L": {
+   "item": "minecraft:glass_pane"
+  }
+ },
+ "result": {
+  "item": "tacguns:m4a1"
+ }
+}

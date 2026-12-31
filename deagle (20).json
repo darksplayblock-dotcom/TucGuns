@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "GGG",
+  " DG",
+  "  I"
+ ],
+ "key": {
+  "D": {
+   "item": "minecraft:black_dye"
+  },
+  "G": {
+   "item": "minecraft:gold_ingot"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  }
+ },
+ "result": {
+  "item": "tacguns:deagle"
+ }
+}
