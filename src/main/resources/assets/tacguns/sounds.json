@@ -1,0 +1,176 @@
+{
+ "shot_glock17": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_glock17"
+  ]
+ },
+ "shot_usp45": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_usp45"
+  ]
+ },
+ "shot_m9": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_m9"
+  ]
+ },
+ "shot_deagle": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_deagle"
+  ]
+ },
+ "shot_revolver": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_revolver"
+  ]
+ },
+ "shot_mp5": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_mp5"
+  ]
+ },
+ "shot_ump45": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_ump45"
+  ]
+ },
+ "shot_p90": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_p90"
+  ]
+ },
+ "shot_uzi": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_uzi"
+  ]
+ },
+ "shot_ak47": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_ak47"
+  ]
+ },
+ "shot_m4a1": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_m4a1"
+  ]
+ },
+ "shot_m16a4": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_m16a4"
+  ]
+ },
+ "shot_scar_h": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_scar_h"
+  ]
+ },
+ "shot_aug": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_aug"
+  ]
+ },
+ "shot_famas": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_famas"
+  ]
+ },
+ "shot_awp": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_awp"
+  ]
+ },
+ "shot_svd": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_svd"
+  ]
+ },
+ "shot_kar98k": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_kar98k"
+  ]
+ },
+ "shot_m870": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_m870"
+  ]
+ },
+ "shot_saiga12": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_saiga12"
+  ]
+ },
+ "shot_m249": {
+  "subtitle": "subtitles.tacguns.shot",
+  "sounds": [
+   "tacguns:shot_m249"
+  ]
+ },
+ "mag_out": {
+  "subtitle": "subtitles.tacguns.mech",
+  "sounds": [
+   "tacguns:mag_out"
+  ]
+ },
+ "mag_in": {
+  "subtitle": "subtitles.tacguns.mech",
+  "sounds": [
+   "tacguns:mag_in"
+  ]
+ },
+ "bolt": {
+  "subtitle": "subtitles.tacguns.mech",
+  "sounds": [
+   "tacguns:bolt"
+  ]
+ },
+ "pump": {
+  "subtitle": "subtitles.tacguns.mech",
+  "sounds": [
+   "tacguns:pump"
+  ]
+ },
+ "shell_in": {
+  "subtitle": "subtitles.tacguns.mech",
+  "sounds": [
+   "tacguns:shell_in"
+  ]
+ },
+ "empty": {
+  "subtitle": "subtitles.tacguns.mech",
+  "sounds": [
+   "tacguns:empty"
+  ]
+ },
+ "casing": {
+  "subtitle": "subtitles.tacguns.mech",
+  "sounds": [
+   "tacguns:casing"
+  ]
+ },
+ "hit": {
+  "subtitle": "subtitles.tacguns.mech",
+  "sounds": [
+   "tacguns:hit"
+  ]
+ }
+}
